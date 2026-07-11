@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi there! I'm Juan Manuel 👋
+# Hi there! I'm Juan Manuel 
 
 ### Computer Engineering Student · Software Developer
 
@@ -81,7 +81,7 @@ Best practices, clean code, and scalable systems.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
 
 </div>
 
