@@ -5,10 +5,6 @@
 
 ### Estudiante de Ingeniería Informática · Desarrollador de Software
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Construyendo+software+con+prop%C3%B3sito;Explorando+Inteligencia+Artificial;Aprendiendo+algo+nuevo+cada+d%C3%ADa;Bienvenido+a+mi+perfil" alt="Typing SVG" />
-
-</div>
-
 <br>
 
 ## 🧭 Sobre mí
