@@ -1,80 +1,48 @@
 
 <div align="center">
 
-# Juan Manuel Peláez Tamayo
+# ¡Hola! Soy Juan Manuel 👋
 
-### Estudiante de Ingeniería Informática · Desarrollo de Software & IA
+### Estudiante de Ingeniería Informática · Desarrollador de Software
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Construyendo+software+con+prop%C3%B3sito;Explorando+Inteligencia+Artificial;Desarrollo+Web+%7C+Backend+%7C+Frontend;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG" />
-
-<br>
-
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jpelaez735@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Location](https://img.shields.io/badge/La%20Estrella%2C%20Antioquia-2E9EF7?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Construyendo+software+con+prop%C3%B3sito;Explorando+Inteligencia+Artificial;Aprendiendo+algo+nuevo+cada+d%C3%ADa;Bienvenido+a+mi+perfil" alt="Typing SVG" />
 
 </div>
 
 <br>
 
-## 🧭 Quién soy
+## 🧭 Sobre mí
 
-Soy Juan Manuel, estudiante de **octavo semestre de Ingeniería Informática** en la Corporación Universitaria Unilasallista. Combino mis conocimientos en **Java, Python y SQL** con experiencia real gestionando operaciones y atención al cliente, lo que me ha dado una mirada práctica sobre cómo la tecnología resuelve problemas de negocio, no solo problemas de código.
+Soy Juan Manuel Pelaez, estudiante de **Ingeniería Informática** apasionado por transformar ideas en soluciones digitales reales. Disfruto tanto del proceso de diseñar una arquitectura sólida como el de pulir los últimos detalles de una interfaz. Mi enfoque combina curiosidad técnica con disciplina de ingeniería.
 
-Soy una persona analítica, proactiva y con facilidad para adaptarme a entornos nuevos. Actualmente estoy enfocando mi aprendizaje en **desarrollo web y frameworks modernos**, buscando dar el salto hacia proyectos con impacto profesional real.
-
-<br>
-
-## 🧩 Sobre mí
-
-```yaml
-nombre: Juan Manuel Peláez Tamayo
-carrera: Ingeniería Informática — 8vo semestre
-universidad: Corporación Universitaria Unilasallista (2023 - Actualidad)
-ubicación: La Estrella, Antioquia, Colombia
-enfoque: Desarrollo de Software · Desarrollo Web · Inteligencia Artificial
-fortalezas: [Análisis, Liderazgo, Trabajo en equipo, Creatividad, Proactividad]
-frase: "Aprendo con facilidad y actúo con responsabilidad y compromiso."
-```
+- 🎓 Formándome en Ingeniería Informática
+- 💻 Enfocado en desarrollo de software y desarrollo web
+- 🤖 Explorando el mundo de la Inteligencia Artificial
+- 🚀 Siempre en busca de nuevos retos y proyectos con impacto
+- 📚 Creo firmemente en el aprendizaje continuo como motor de crecimiento
 
 <br>
 
-## 💼 Experiencia
-
-**Administrador de negocio — Apolo 13**
-Responsable de la atención al cliente, manejo de redes sociales y control operativo del negocio, incluyendo gestión de caja, inventarios y planificación de campañas para aumentar la visibilidad de la marca. Esta experiencia fortaleció mis habilidades de organización, comunicación y gestión eficiente de tareas en entornos dinámicos.
-
-<br>
-
-## 🎓 Educación
-
-| Nivel | Institución | Periodo |
-|---|---|---|
-| Pregrado — Ingeniería Informática | Corporación Universitaria Unilasallista | 2023 - Actualidad |
-| Bachillerato | Institución Educativa Gabriel Echavarría | Promoción 2022 |
-
-<br>
-
-## 🔭 Áreas de interés
+## 🎯 Intereses tecnológicos
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-**💻 Desarrollo de Software**
-Lógica de programación, resolución de problemas y buenas prácticas con Java y Python.
-
-</td>
-<td width="33%" valign="top">
+<td width="33%" align="center">
 
 **🌐 Desarrollo Web**
-Aplicaciones full-stack con JavaScript, React y Node.js.
+Interfaces modernas, APIs robustas y experiencias fluidas de extremo a extremo.
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" align="center">
 
-**🤖 Inteligencia Artificial**
-Explorando cómo aplicar IA a procesos y productos reales.
+**🧠 Inteligencia Artificial**
+Modelos, automatización inteligente y aplicaciones prácticas de ML.
+
+</td>
+<td width="33%" align="center">
+
+**⚙️ Arquitectura de Software**
+Buenas prácticas, código limpio y sistemas escalables.
 
 </td>
 </tr>
@@ -82,71 +50,72 @@ Explorando cómo aplicar IA a procesos y productos reales.
 
 <br>
 
-## 🛠️ Stack tecnológico
+## 🛠️ Tecnologías y herramientas
 
 <div align="center">
 
 **Lenguajes**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-**Frontend & Backend**
+**Frontend**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend & Datos**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Bases de datos & Cloud**
-
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+**IA & Datos**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 **Herramientas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
 <br>
 
-## 🤝 Habilidades blandas
-
-- Análisis y resolución de problemas
-- Liderazgo y trabajo en equipo
-- Creatividad e innovación
-- Proactividad para proponer ideas
-- Adaptabilidad a entornos multiculturales y remotos
-- Servicio al cliente y comunicación efectiva
-
-<br>
-
-## 📊 Actividad en GitHub
+## 📊 Estadísticas de GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=xJelaex&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xJelaex&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Xjpelaez&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xjpelaez&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br>
+</div>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=xJelaex&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Xjpelaez&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 <br>
 
+## 🏆 Trofeos
+
 <div align="center">
 
-### 🏆 Trofeos
-
-<img src="https://github-profile-trophy.vercel.app/?username=xJelaex&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="Trofeos de GitHub" />
+<img src="https://github-profile-trophy.vercel.app/?username=Xjpelaez&theme=tokyonight&no-frame=true&row=1&column=7" />
 
 </div>
 
@@ -158,44 +127,36 @@ Explorando cómo aplicar IA a procesos y productos reales.
 <tr>
 <td width="50%">
 
-### 📌 Nombre del proyecto 1
-Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo hace interesante.
+### 📌 [Nombre del proyecto 1](https://github.com/Xjpelaez/repositorio-1)
+Breve descripción del proyecto: qué problema resuelve y qué tecnologías utiliza.
 
-`Tecnología A` `Tecnología B` `Tecnología C`
-
-[🔗 Ver repositorio](https://github.com/xJelaex)
+`Python` `React` `API REST`
 
 </td>
 <td width="50%">
 
-### 📌 Nombre del proyecto 2
-Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo hace interesante.
+### 📌 [Nombre del proyecto 2](https://github.com/Xjpelaez/repositorio-2)
+Breve descripción del proyecto: qué problema resuelve y qué tecnologías utiliza.
 
-`Tecnología A` `Tecnología B` `Tecnología C`
-
-[🔗 Ver repositorio](https://github.com/xJelaex)
+`Node.js` `MongoDB` `Docker`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 📌 Nombre del proyecto 3
-Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo hace interesante.
+### 📌 [Nombre del proyecto 3](https://github.com/Xjpelaez/repositorio-3)
+Breve descripción del proyecto: qué problema resuelve y qué tecnologías utiliza.
 
-`Tecnología A` `Tecnología B` `Tecnología C`
-
-[🔗 Ver repositorio](https://github.com/xJelaex)
+`TensorFlow` `Python` `IA`
 
 </td>
 <td width="50%">
 
-### 📌 Nombre del proyecto 4
-Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo hace interesante.
+### 📌 [Nombre del proyecto 4](https://github.com/Xjpelaez/repositorio-4)
+Breve descripción del proyecto: qué problema resuelve y qué tecnologías utiliza.
 
-`Tecnología A` `Tecnología B` `Tecnología C`
-
-[🔗 Ver repositorio](https://github.com/xJelaex)
+`TypeScript` `Next.js` `Tailwind`
 
 </td>
 </tr>
@@ -203,12 +164,13 @@ Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo ha
 
 <br>
 
-## 🎯 Hacia dónde voy
+## 🎯 Objetivos profesionales
 
-- Consolidarme como desarrollador full-stack con bases sólidas en Java, Python y JavaScript.
-- Profundizar en inteligencia artificial y su aplicación en proyectos reales.
-- Aportar mi experiencia en gestión y atención al cliente a equipos de producto y tecnología.
-- Conseguir una oportunidad profesional donde pueda crecer y aportar valor desde el primer día.
+- 🏗️ Consolidarme como desarrollador full-stack con bases sólidas en ingeniería de software
+- 🤖 Profundizar en inteligencia artificial y su aplicación en productos reales
+- 🌍 Participar en proyectos open source y aportar a la comunidad
+- 📈 Crecer hacia roles de mayor responsabilidad técnica, sin dejar de programar
+- 🤝 Colaborar en equipos multidisciplinarios que resuelvan problemas reales
 
 <br>
 
@@ -216,11 +178,9 @@ Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo ha
 
 <div align="center">
 
-¿Tienes un proyecto en mente, una idea o simplemente quieres conectar? Escríbeme.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xJelaex)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jpelaez735@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xjpelaez)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
 
 </div>
 
@@ -228,8 +188,8 @@ Breve descripción de qué hace el proyecto, qué problema resuelve y qué lo ha
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=xJelaex&style=for-the-badge&color=2E9EF7&label=Visitas+al+perfil" alt="Visitas al perfil"/>
+*"El código es la herramienta; resolver problemas, el objetivo."*
 
-*Gracias por pasar por aquí — vuelve pronto, siempre hay algo nuevo en construcción.* 🚧
+![Profile Views](https://komarev.com/ghpvc/?username=Xjpelaez&color=2E9EF7&style=flat)
 
 </div>
