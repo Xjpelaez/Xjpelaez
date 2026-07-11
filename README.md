@@ -1,44 +1,44 @@
 
 <div align="center">
 
-# ¡Hola! Soy Juan Manuel 👋
+# Hi there! I'm Juan Manuel 👋
 
-### Estudiante de Ingeniería Informática · Desarrollador de Software
-
-<br>
-
-## 🧭 Sobre mí
-
-Soy Juan Manuel Pelaez, estudiante de **Ingeniería Informática** apasionado por transformar ideas en soluciones digitales reales. Disfruto tanto del proceso de diseñar una arquitectura sólida como el de pulir los últimos detalles de una interfaz. Mi enfoque combina curiosidad técnica con disciplina de ingeniería.
-
-- 🎓 Formándome en Ingeniería Informática
-- 💻 Enfocado en desarrollo de software y desarrollo web
-- 🤖 Explorando el mundo de la Inteligencia Artificial
-- 🚀 Siempre en busca de nuevos retos y proyectos con impacto
-- 📚 Creo firmemente en el aprendizaje continuo como motor de crecimiento
+### Computer Engineering Student · Software Developer
 
 <br>
 
-## 🎯 Intereses tecnológicos
+## 🧭 About Me
+
+I'm Juan Manuel Pelaez, a **Computer Engineering** student passionate about turning ideas into real digital solutions. I enjoy both the process of designing a solid architecture and polishing the final details of an interface. My approach combines technical curiosity with engineering discipline.
+
+- 🎓 Studying Computer Engineering
+- 💻 Focused on software development and web development
+- 🤖 Exploring the world of Artificial Intelligence
+- 🚀 Always looking for new challenges and impactful projects
+- 📚 A firm believer in continuous learning as a driver of growth
+
+<br>
+
+## 🎯 Tech Interests
 
 <table>
 <tr>
 <td width="33%" align="center">
 
-**🌐 Desarrollo Web**
-Interfaces modernas, APIs robustas y experiencias fluidas de extremo a extremo.
+**🌐 Web Development**
+Modern interfaces, robust APIs, and seamless end-to-end experiences.
 
 </td>
 <td width="33%" align="center">
 
-**🧠 Inteligencia Artificial**
-Modelos, automatización inteligente y aplicaciones prácticas de ML.
+**🧠 Artificial Intelligence**
+Models, intelligent automation, and practical ML applications.
 
 </td>
 <td width="33%" align="center">
 
-**⚙️ Arquitectura de Software**
-Buenas prácticas, código limpio y sistemas escalables.
+**⚙️ Software Architecture**
+Best practices, clean code, and scalable systems.
 
 </td>
 </tr>
@@ -46,11 +46,11 @@ Buenas prácticas, código limpio y sistemas escalables.
 
 <br>
 
-## 🛠️ Tecnologías y herramientas
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-**Lenguajes**
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -63,20 +63,19 @@ Buenas prácticas, código limpio y sistemas escalables.
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-
-**Backend & Datos**
+**Backend & Data**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**IA & Datos**
+**AI & Data**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Herramientas**
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -88,13 +87,13 @@ Buenas prácticas, código limpio y sistemas escalables.
 
 <br>
 
-## 📬 Contacto
+## 📬 Contact
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xjpelaez)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/tu-usuario](https://www.linkedin.com/in/juan-manuel-pelaez-tamayo-599290354/))
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](xjpelaez735@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-manuel-pelaez-tamayo-599290354/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jpelaez735@gmail.com)
 
 </div>
 
@@ -102,7 +101,7 @@ Buenas prácticas, código limpio y sistemas escalables.
 
 <div align="center">
 
-*"El código es la herramienta; resolver problemas, el objetivo."*
+*"Code is the tool; solving problems is the goal."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Xjpelaez&color=2E9EF7&style=flat)
 
