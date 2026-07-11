@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/Xjpelaez)
+
 <div align="center">
 
 # Juan Manuel Peláez Tamayo
