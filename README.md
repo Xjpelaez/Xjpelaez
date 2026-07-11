@@ -101,8 +101,4 @@ Best practices, clean code, and scalable systems.
 
 <div align="center">
 
-*"Code is the tool; solving problems is the goal."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Xjpelaez&color=2E9EF7&style=flat)
-
-</div>
